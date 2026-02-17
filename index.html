@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RelaxWalk - Premium Men's Slippers & Sandals</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>RelaxWalk</h1>
+                    <p class="tagline">Comfort in Every Step</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="#catalog">Catalog</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="admin.html" class="admin-link">Admin</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Premium Men's Footwear</h2>
+            <p>Discover our exclusive collection of slippers and sandals designed for ultimate comfort</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filters" id="catalog">
+        <div class="container">
+            <h2>Our Collection</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="slippers">Slippers</button>
+                <button class="filter-btn" data-category="sandals">Sandals</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products">
+        <div class="container">
+            <div id="products-grid" class="products-grid">
+                <!-- Loading indicator -->
+                <div class="loading">Loading products...</div>
+            </div>
+            <div id="no-products" class="no-products" style="display: none;">
+                <p>No products available yet. Please check back soon!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About RelaxWalk</h2>
+            <p>At RelaxWalk, we believe in combining style with comfort. Our men's slippers and sandals are crafted with premium materials to ensure durability and comfort for everyday wear. Each piece is designed to provide the perfect blend of relaxation and style.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p><strong>Email:</strong> info@relaxwalk.company</p>
+                <p><strong>Website:</strong> relaxwalk.company</p>
+                <p><strong>Business Hours:</strong> Mon-Sat, 9 AM - 6 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 RelaxWalk. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Firebase Scripts -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/firebase-config.js"></script>
+    <script src="js/catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - RelaxWalk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>RelaxWalk Admin</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Back to Site</a></li>
+                    <li><a href="#" id="logout-btn">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <section id="login-section" class="admin-section">
+        <div class="container">
+            <div class="admin-box">
+                <h2>Admin Login</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                    <p id="login-error" class="error-message"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Dashboard -->
+    <section id="dashboard-section" class="admin-section" style="display: none;">
+        <div class="container">
+            <h2>Product Management</h2>
+            
+            <!-- Add Product Form -->
+            <div class="admin-box">
+                <h3 id="form-title">Add New Product</h3>
+                <form id="product-form">
+                    <input type="hidden" id="edit-product-id">
+                    
+                    <div class="form-group">
+                        <label for="product-name">Product Name *</label>
+                        <input type="text" id="product-name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-category">Category *</label>
+                        <select id="product-category" required>
+                            <option value="">Select Category</option>
+                            <option value="slippers">Slippers</option>
+                            <option value="sandals">Sandals</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-price">Price (PKR) *</label>
+                        <input type="number" id="product-price" required min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-sizes">Available Sizes *</label>
+                        <input type="text" id="product-sizes" placeholder="e.g., 6, 7, 8, 9, 10, 11" required>
+                        <small>Separate sizes with commas</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-colors">Available Colors *</label>
+                        <input type="text" id="product-colors" placeholder="e.g., Black, Brown, Navy" required>
+                        <small>Separate colors with commas</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-description">Description</label>
+                        <textarea id="product-description" rows="4"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-image">Image URL *</label>
+                        <input type="url" id="product-image" placeholder="https://example.com/image.jpg" required>
+                        <small>Enter the direct URL to the product image</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-stock">In Stock</label>
+                        <select id="product-stock">
+                            <option value="true">Yes</option>
+                            <option value="false">No</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary" id="submit-btn">Add Product</button>
+                        <button type="button" class="btn btn-secondary" id="cancel-btn" style="display: none;">Cancel</button>
+                    </div>
+                    <p id="form-message" class="success-message"></p>
+                </form>
+            </div>
+
+            <!-- Products List -->
+            <div class="admin-box">
+                <h3>Existing Products</h3>
+                <div id="products-list">
+                    <p>Loading products...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Firebase Scripts -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/firebase-config.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "sample_products": {
+    "product_1": {
+      "name": "Classic Comfort Slippers",
+      "category": "slippers",
+      "price": 1299,
+      "sizes": "6, 7, 8, 9, 10, 11",
+      "colors": "Black, Brown, Navy",
+      "description": "Ultra-soft indoor slippers with memory foam cushioning. Perfect for everyday wear around the house.",
+      "imageUrl": "https://via.placeholder.com/800x800?text=Classic+Comfort+Slippers",
+      "inStock": true,
+      "createdAt": "2024-02-15T10:00:00Z",
+      "updatedAt": "2024-02-15T10:00:00Z"
+    },
+    "product_2": {
+      "name": "Premium Leather Sandals",
+      "category": "sandals",
+      "price": 1899,
+      "sizes": "7, 8, 9, 10, 11",
+      "colors": "Tan, Dark Brown, Black",
+      "description": "Handcrafted genuine leather sandals with adjustable straps. Ideal for casual outdoor wear.",
+      "imageUrl": "https://via.placeholder.com/800x800?text=Premium+Leather+Sandals",
+      "inStock": true,
+      "createdAt": "2024-02-15T10:05:00Z",
+      "updatedAt": "2024-02-15T10:05:00Z"
+    },
+    "product_3": {
+      "name": "Summer Beach Sandals",
+      "category": "sandals",
+      "price": 899,
+      "sizes": "6, 7, 8, 9, 10, 11, 12",
+      "colors": "Blue, Gray, Olive Green",
+      "description": "Lightweight and waterproof sandals perfect for beach and poolside activities.",
+      "imageUrl": "https://via.placeholder.com/800x800?text=Summer+Beach+Sandals",
+      "inStock": true,
+      "createdAt": "2024-02-15T10:10:00Z",
+      "updatedAt": "2024-02-15T10:10:00Z"
+    },
+    "product_4": {
+      "name": "Cozy Winter Slippers",
+      "category": "slippers",
+      "price": 1499,
+      "sizes": "7, 8, 9, 10, 11",
+      "colors": "Charcoal, Burgundy, Navy Blue",
+      "description": "Warm fleece-lined slippers with anti-slip rubber sole. Keeps your feet warm during cold weather.",
+      "imageUrl": "https://via.placeholder.com/800x800?text=Cozy+Winter+Slippers",
+      "inStock": false,
+      "createdAt": "2024-02-15T10:15:00Z",
+      "updatedAt": "2024-02-15T10:15:00Z"
+    }
+  },
+  "note": "This is a sample data structure. Upload actual product data through the admin panel."
+}
