@@ -1,6 +1,7 @@
 // Admin Panel functionality
 
 
+
 let currentUser = null;
 let editingProductId = null;
 

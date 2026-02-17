@@ -1,5 +1,6 @@
 // Catalog functionality for homepage
 
+
 let allProducts = [];
 let currentFilter = 'all';
 
